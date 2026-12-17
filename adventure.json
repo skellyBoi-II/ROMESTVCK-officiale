@@ -7,21 +7,18 @@
 			"100855018780708322446"
 	],
 	"n": "ROMESTVCK",
-	"r": "We have to go back, back to the future!",
+	"r": "Historia bona in lingua mala!",
 	"h": 2,
 	"t": [
 			"tnstaap",
 			"suggestions",
 			"puzzles",
-			"there's",
-			"no",
-			"such",
-			"thing",
+			"ROMESTVCK",
 			"as",
 			"a",
 			"paradox"
 	],
-	"a": "FlaringK",
+	"a": "skellyBoi88",
 	"w": "https://flaringk.github.io/Portfolio/",
 	"o": "https://file.garden/X1htvgJ0DEp_tp-Z/NoParadox/icon.png",
 	"q": "",
@@ -76,23 +73,23 @@
 	"p": [
 			{
 					"d": 1650891635402,
-					"c": "There's no such thing as a <div class=\"combo\" style=\"color: orange; --shadow: red\">ParadoX!</div>",
-					"b": "[img]https://file.garden/X1htvgJ0DEp_tp-Z/NoParadox/0001.png[/img]\n\nA young man stands in the parking lot of the TriPines Mall, it just so happens today, October 26th 2022, was the day this young man's good friend was to show him a time machine, made out of a car. Unfortunately, said showcase has been halted with the presence of terrorists, who have shot this young man's good friend in the back for stealing their plutonium, which this young man's good friend was using to fuel his time machine. It is only now, in this moment of tremendous intensity, that this young man will finally get a name!\n\nWhat will the name of this young man be?",
+					"c": "ROMESTVCK",
+					"b": "[img]https://file.garden/ayNE5aQZM3s83z1H/00001.gif[/img]",
 					"n": [
 							2
 					]
 			},
 			{
 					"d": 1650895280796,
-					"c": "Enter name",
-					"b": "[img]https://file.garden/X1htvgJ0DEp_tp-Z/NoParadox/0002.gif[/img]\n\nThe young man seems insulted you'd be joking at a time like this, or maybe the young man is just panicking, it's hard to tell.",
+					"c": "Nomen inscribe",
+					"b": "[img]https://file.garden/ayNE5aQZM3s83z1H/00002.gif[/img]\n\n",
 					"n": [
 							3
 					]
 			},
 			{
 					"d": 1650895280796,
-					"c": "Try again.",
+					"c": "Iterum tempta.",
 					"b": "[img]https://file.garden/X1htvgJ0DEp_tp-Z/NoParadox/0003.gif[/img]\n\nThe young man calls it good enough.\n\nWill will you do?",
 					"n": [
 							4
